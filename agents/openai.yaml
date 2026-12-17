@@ -1,0 +1,4 @@
+interface:
+  display_name: "还原马赛克文字"
+  short_description: "读出口令红包截图里的马赛克文字，逐字比对原始字形和数字"
+  default_prompt: "用 $mosaic-text 逐张还原图片里的马赛克口令，保留原字形并标出疑点。"

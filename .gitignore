@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
+# Keep local screenshots and recognition logs out of the public repository.
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.webp
+*.json
+*.jsonl
+*.log
